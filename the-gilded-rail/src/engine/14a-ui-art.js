@@ -60,7 +60,7 @@ const UIArt = {
   portrait(id){ return this.root+'portrait-'+id+'.webp'; },
   cpuPortrait(){ return Game.mode==='cpu' ? this.portrait(Game.match ? Game.match.opp.id : ['cpu-regular','cpu-hustler','cpu-shark'][Game.diff]||'cpu-regular') : null; },
   image(file, cls='', alt=''){
-    return '<img class="'+cls+'" src="'+this.root+file+'.webp" alt="'+alt+'" width="640" height="400" loading="lazy" decoding="async">';
+    return '<img class="'+cls+'" src="'+this.root+file+'.webp" alt="'+alt+'" width="768" height="512" loading="lazy" decoding="async">';
   },
   header(kicker,title,desc,art){
     return '<div class="collection-head">'+(art?this.image(art,'collection-cover'):'')+'<div class="collection-head-copy"><div class="deco-eyebrow">'+kicker+'</div><h2 id="modal-title">'+title+'</h2>'+(desc?'<p>'+desc+'</p>':'')+'</div></div>';
