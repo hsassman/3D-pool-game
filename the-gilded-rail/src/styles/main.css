@@ -285,7 +285,7 @@ body.charging #status.show{transform:translate(-50%,0)}
 
 /* ---------- Bento main menu ----------
    Image-swap hooks: drop real artwork by pointing these vars at a file, e.g.
-   #bento{--art-career:url(public/assets/ui/career.jpg)} - the gradient below stays
+   #bento{--art-career:url(/assets/ui/career.jpg)} - the gradient below stays
    as a fallback. Small tiles never carry artwork. */
 #bento{position:relative;display:flex;flex-direction:column;gap:clamp(8px,1.6vh,16px);
   width:min(1080px,95vw);max-height:96vh;overflow:auto;
